@@ -1,0 +1,1 @@
+using functionandActionService as service from '../../srv/catalogService/catalogService';

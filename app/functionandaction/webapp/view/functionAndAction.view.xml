@@ -1,0 +1,70 @@
+<mvc:View
+    controllerName="functionandaction.controller.functionAndAction"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+>
+    <Page
+        id="page"
+        title="{i18n>title}"
+    >
+        <content>
+            <VBox
+                id="v"
+                class="sapUiSmallMargin"
+                renderType="Bare"
+            >
+                <Button
+                    id="btnErrorFunction"
+                    text="Call errorFuction (Function)"
+                    type="Reject"
+                    press="onErrorFunction"
+                    width="280px"
+                />
+                <Button
+                    id="btnSuccessFunction"
+                    text="Call successFunction (Function)"
+                    type="Accept"
+                    press="onSuccessFunction"
+                    width="280px"
+                />
+                <Button
+                    id="btnErrorAction"
+                    text="Call errorAction (Action)"
+                    type="Reject"
+                    press="onErrorAction"
+                    width="280px"
+                />
+                <Button
+                    id="btnSuccessAction"
+                    text="Call successAction (Action)"
+                    type="Accept"
+                    press="onSuccessAction"
+                    width="280px"
+                />
+
+                <!-- New 4 buttons -->
+                <Button
+                    text="Compute Score (Function)"
+                    press="onComputeScore"
+                    type="Default"
+                />
+                <Button
+                    text="Check Eligibility (Function)"
+                    press="onCheckEligibility"
+                    type="Default"
+                />
+                <Button
+                    text="Upsert Student (Action)"
+                    press="onUpsertStudent"
+                    type="Emphasized"
+                />
+                <Button
+                    text="Send Notification (Action)"
+                    press="onSendNotification"
+                    type="Attention"
+                />
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>
