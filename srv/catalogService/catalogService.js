@@ -93,6 +93,22 @@ class functionandActionService extends cds.ApplicationService {
         });
 
 
+
+
+
+
+
+
+
+
+
+
+
+        // getting user data.
+
+        this.on('me',customlogic.getUserData);
+
+
         return super.init();
     }
 }

@@ -43,6 +43,12 @@
                     width="280px"
                 />
 
+                <!-- Showing user info and roles if any -->
+                <Button
+                    text="Show User Info"
+                    press="onShowUserInfo"
+                />
+
                 <!-- New 4 buttons -->
                 <Button
                     text="Compute Score (Function)"

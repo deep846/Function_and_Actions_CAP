@@ -83,6 +83,30 @@ sap.ui.define([
         },
 
 
+        
+        onShowUserInfo: async function () {
+            try {
+                const oModel = this.getView().getModel();   // OData V4 model
+
+                const oFn = oModel.bindContext("/me(...)");
+                await oFn.execute();
+
+                const me = await oFn.requestObject();
+
+                MessageBox.information(
+                    `Logged-in User Details:\n\n` +
+                    `User ID : ${me.id}\n` +
+                    `Email   : ${me.email}\n` +
+                    `Roles   : ${me.roles.join(", ")}`
+                );
+
+            } catch (e) {
+                console.error("Failed to load user info", e);
+                MessageBox.error("Unable to retrieve user info");
+            }
+        },
+
+
 
 
 

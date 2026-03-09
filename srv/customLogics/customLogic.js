@@ -29,9 +29,22 @@ const successAction = async function (req) {
   
 };
 
+const getUserData = async function(req){
+  
+const u = req.user;
+
+  return {
+    id: u.id,
+    email: u.attr.email,
+    roles: Object.keys(u.roles)
+  };
+
+}
+
 module.exports = {
   errorAction,
   errorFuction,
   successAction,
-  successFunction
+  successFunction,
+  getUserData
 };

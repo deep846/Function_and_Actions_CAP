@@ -34,6 +34,8 @@ service functionandActionService {
     //    (Semantically odd for a function, but valid if you just want to trigger read-only checks)
     function checkEligibility(age: Integer, enrolled: Boolean) returns {};
 
+    function me() returns {};
+
 
     // 3) Action with parameters + return (side effects allowed)
     action   upsertStudent(student: {
